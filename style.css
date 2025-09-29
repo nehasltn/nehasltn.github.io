@@ -1,0 +1,124 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #6dd5fa, #2980b9);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+}
+
+.app {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 400px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input area */
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+}
+#taskInput:focus {
+  border-color: #2980b9;
+}
+
+#priority {
+  padding: 8px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+}
+
+#addBtn {
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#addBtn:hover {
+  background: #1e8449;
+}
+
+/* Task list */
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f9fc;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  transition: transform 0.2s;
+}
+.task-item:hover {
+  transform: scale(1.02);
+}
+
+/* Priority colors */
+.low { border-left: 6px solid #2ecc71; }
+.medium { border-left: 6px solid #f1c40f; }
+.high { border-left: 6px solid #e74c3c; }
+
+.task-item.completed {
+  text-decoration: line-through;
+  color: gray;
+  background: #ecf0f1;
+}
+
+/* Delete button */
+.task-item button {
+  background: #e74c3c;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.task-item button:hover {
+  background: #c0392b;
+}
+
+/* Clear all */
+.actions {
+  text-align: center;
+  margin-top: 15px;
+}
+
+#clearAll {
+  background: #8e44ad;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#clearAll:hover {
+  background: #6c3483;
+}

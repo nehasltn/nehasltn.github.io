@@ -1,27 +1,30 @@
-echo "<!DOCTYPE html>
-<html lang='en'>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset='UTF-8'>
-  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
-  <title>Welcome to My Website</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      background: #f0f8ff;
-      color: #333;
-      padding: 50px;
-    }
-    h1 {
-      color: #0066cc;
-    }
-    p {
-      font-size: 18px;
-    }
-  </style>
+  <meta charset="UTF-8">
+  <title>Unique To-Do App</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, GitHub Pages! 🚀</h1>
-  <p>This is my first static website hosted on GitHub Pages.</p>
+  <div class="app">
+    <h1>My Unique To-Do</h1>
+    
+    <div class="input-area">
+      <input type="text" id="taskInput" placeholder="Type your task...">
+      <select id="priority">
+        <option value="low">🟢 Low</option>
+        <option value="medium">🟡 Medium</option>
+        <option value="high">🔴 High</option>
+      </select>
+      <button id="addBtn">➕</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="actions">
+      <button id="clearAll">Clear All</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
 </body>
-</html>" > index.html
+</html>
